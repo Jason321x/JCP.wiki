@@ -1,0 +1,3 @@
+Welcome to the JCP wiki!
+This is jxx`s code practices, consisting of some good code practices, some idea on tech and life, and so on...
+So,let`s begin to enter a new world!
